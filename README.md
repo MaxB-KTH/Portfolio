@@ -12,10 +12,11 @@ my résumé provides a brief technical overview of PSE.
 
 ## Video Presentation
 
-In the following video, I present two of my software development
-projects – PSE, an independently developed game engine and application
-framework, and Kalabalik, a multiplayer game developed as part of a
-university group project at KTH Royal Institute of Technology.
+In the following video, I present PSE, a game engine and application
+framework that I am independently developing, and a real-time multiplayer
+game developed as part of a group project at KTH Royal Institute of
+Technology, for which I designed the software architecture and implemented
+the multithreaded networking functionality.
 
 <!-- Insert clickable video thumbnail here -->
 
