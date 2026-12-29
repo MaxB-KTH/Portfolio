@@ -8,7 +8,7 @@ Welcome to my software development portfolio.
 
 For information about my background, qualifications and technical
 experience, please refer to my cover letter and résumé. Appendix 1 of
-my résumé provides technical description of PSE.
+my résumé provides a technical description of PSE.
 
 The source code is maintained in private repositories. I would be happy
 to demonstrate the implementation, discuss architectural decisions and
